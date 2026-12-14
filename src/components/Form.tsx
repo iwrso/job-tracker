@@ -31,8 +31,6 @@ const Form = () => {
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(formData),
     });
-
-    console.log("reponse: ", response.body);
   };
 
   return (
